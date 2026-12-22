@@ -1,9 +1,6 @@
 name: 🤖 AutoRecibos AI - Ejecución Diaria de Recibos y WhatsApp
 
 on:
-  schedule:
-    # Se ejecuta todos los días a las 08:00 AM Hora Perú (13:00 UTC)
-    - cron: '0 13 * * *'
   workflow_dispatch:
     inputs:
       demo_mode:
